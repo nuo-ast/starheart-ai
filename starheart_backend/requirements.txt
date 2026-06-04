@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+pymysql
+sqlalchemy
+pydantic
+python-dotenv
+cryptography
+python-multipart
+apscheduler

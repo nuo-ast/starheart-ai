@@ -1,0 +1,18 @@
+﻿# Python后端过滤
+starheart_backend/venv/
+starheart_backend/__pycache__/
+starheart_backend/*.log
+starheart_backend/static/images/
+*.pyc
+
+# Flutter前端过滤
+starheart/build/
+starheart/.dart_tool/
+starheart/android/.gradle/
+starheart/ios/Pods/
+starheart/*.apk
+
+# 编辑器&系统文件
+.idea/
+.vscode/
+.DS_Store
